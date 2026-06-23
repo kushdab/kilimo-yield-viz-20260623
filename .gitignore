@@ -1,0 +1,32 @@
+# R-specific
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+
+# Output files
+outputs/
+
+# Packrat / renv
+packrat/lib*/
+packrat/src/
+renv/library/
+renv/staging/
+.renv/
+
+# knitr / rmarkdown
+*_cache/
+*_files/
+*.html
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+~$*
